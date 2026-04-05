@@ -1,0 +1,4002 @@
+[
+  {
+    "nombre": "Pink",
+    "catalogo": "#118"
+  },
+  {
+    "nombre": "Maroon",
+    "catalogo": "#a47"
+  },
+  {
+    "nombre": "Purple",
+    "catalogo": "#0b6"
+  },
+  {
+    "nombre": "Indigo",
+    "catalogo": "#93b"
+  },
+  {
+    "nombre": "Crimson",
+    "catalogo": "#0a7"
+  },
+  {
+    "nombre": "Aquamarine",
+    "catalogo": "#b9a"
+  },
+  {
+    "nombre": "Crimson",
+    "catalogo": "#3ff"
+  },
+  {
+    "nombre": "Orange",
+    "catalogo": "#e6f"
+  },
+  {
+    "nombre": "Teal",
+    "catalogo": "#cf4"
+  },
+  {
+    "nombre": "Turquoise",
+    "catalogo": "#6ad"
+  },
+  {
+    "nombre": "Yellow",
+    "catalogo": "#499"
+  },
+  {
+    "nombre": "Purple",
+    "catalogo": "#eab"
+  },
+  {
+    "nombre": "Violet",
+    "catalogo": "#1ce"
+  },
+  {
+    "nombre": "Yellow",
+    "catalogo": "#170"
+  },
+  {
+    "nombre": "Khaki",
+    "catalogo": "#ac8"
+  },
+  {
+    "nombre": "Violet",
+    "catalogo": "#d9a"
+  },
+  {
+    "nombre": "Puce",
+    "catalogo": "#8ee"
+  },
+  {
+    "nombre": "Aquamarine",
+    "catalogo": "#cea"
+  },
+  {
+    "nombre": "Purple",
+    "catalogo": "#8ca"
+  },
+  {
+    "nombre": "Maroon",
+    "catalogo": "#88d"
+  },
+  {
+    "nombre": "Violet",
+    "catalogo": "#fe7"
+  },
+  {
+    "nombre": "Purple",
+    "catalogo": "#70d"
+  },
+  {
+    "nombre": "Violet",
+    "catalogo": "#7a2"
+  },
+  {
+    "nombre": "Red",
+    "catalogo": "#f84"
+  },
+  {
+    "nombre": "Purple",
+    "catalogo": "#2c8"
+  },
+  {
+    "nombre": "Goldenrod",
+    "catalogo": "#489"
+  },
+  {
+    "nombre": "Purple",
+    "catalogo": "#94d"
+  },
+  {
+    "nombre": "Aquamarine",
+    "catalogo": "#af2"
+  },
+  {
+    "nombre": "Turquoise",
+    "catalogo": "#3d0"
+  },
+  {
+    "nombre": "Violet",
+    "catalogo": "#5ae"
+  },
+  {
+    "nombre": "Mauv",
+    "catalogo": "#ea3"
+  },
+  {
+    "nombre": "Red",
+    "catalogo": "#d04"
+  },
+  {
+    "nombre": "Aquamarine",
+    "catalogo": "#462"
+  },
+  {
+    "nombre": "Purple",
+    "catalogo": "#05e"
+  },
+  {
+    "nombre": "Violet",
+    "catalogo": "#4b4"
+  },
+  {
+    "nombre": "Turquoise",
+    "catalogo": "#f4d"
+  },
+  {
+    "nombre": "Blue",
+    "catalogo": "#56c"
+  },
+  {
+    "nombre": "Crimson",
+    "catalogo": "#37e"
+  },
+  {
+    "nombre": "Khaki",
+    "catalogo": "#d80"
+  },
+  {
+    "nombre": "Aquamarine",
+    "catalogo": "#b6b"
+  },
+  {
+    "nombre": "Pink",
+    "catalogo": "#a80"
+  },
+  {
+    "nombre": "Crimson",
+    "catalogo": "#c6d"
+  },
+  {
+    "nombre": "Yellow",
+    "catalogo": "#c1a"
+  },
+  {
+    "nombre": "Maroon",
+    "catalogo": "#d86"
+  },
+  {
+    "nombre": "Yellow",
+    "catalogo": "#6c3"
+  },
+  {
+    "nombre": "Violet",
+    "catalogo": "#058"
+  },
+  {
+    "nombre": "Maroon",
+    "catalogo": "#036"
+  },
+  {
+    "nombre": "Khaki",
+    "catalogo": "#4ad"
+  },
+  {
+    "nombre": "Orange",
+    "catalogo": "#820"
+  },
+  {
+    "nombre": "Orange",
+    "catalogo": "#4d0"
+  },
+  {
+    "nombre": "Blue",
+    "catalogo": "#e8c"
+  },
+  {
+    "nombre": "Purple",
+    "catalogo": "#01d"
+  },
+  {
+    "nombre": "Orange",
+    "catalogo": "#a70"
+  },
+  {
+    "nombre": "Violet",
+    "catalogo": "#c90"
+  },
+  {
+    "nombre": "Red",
+    "catalogo": "#0fa"
+  },
+  {
+    "nombre": "Yellow",
+    "catalogo": "#079"
+  },
+  {
+    "nombre": "Maroon",
+    "catalogo": "#b9e"
+  },
+  {
+    "nombre": "Goldenrod",
+    "catalogo": "#d6a"
+  },
+  {
+    "nombre": "Teal",
+    "catalogo": "#2ef"
+  },
+  {
+    "nombre": "Turquoise",
+    "catalogo": "#a67"
+  },
+  {
+    "nombre": "Indigo",
+    "catalogo": "#b04"
+  },
+  {
+    "nombre": "Khaki",
+    "catalogo": "#ea3"
+  },
+  {
+    "nombre": "Indigo",
+    "catalogo": "#58c"
+  },
+  {
+    "nombre": "Goldenrod",
+    "catalogo": "#ebf"
+  },
+  {
+    "nombre": "Blue",
+    "catalogo": "#bb0"
+  },
+  {
+    "nombre": "Aquamarine",
+    "catalogo": "#7fa"
+  },
+  {
+    "nombre": "Fuscia",
+    "catalogo": "#eaa"
+  },
+  {
+    "nombre": "Maroon",
+    "catalogo": "#7d1"
+  },
+  {
+    "nombre": "Fuscia",
+    "catalogo": "#4fd"
+  },
+  {
+    "nombre": "Indigo",
+    "catalogo": "#2da"
+  },
+  {
+    "nombre": "Maroon",
+    "catalogo": "#c4f"
+  },
+  {
+    "nombre": "Puce",
+    "catalogo": "#c4d"
+  },
+  {
+    "nombre": "Indigo",
+    "catalogo": "#cdb"
+  },
+  {
+    "nombre": "Orange",
+    "catalogo": "#977"
+  },
+  {
+    "nombre": "Indigo",
+    "catalogo": "#af6"
+  },
+  {
+    "nombre": "Fuscia",
+    "catalogo": "#8be"
+  },
+  {
+    "nombre": "Indigo",
+    "catalogo": "#a50"
+  },
+  {
+    "nombre": "Violet",
+    "catalogo": "#497"
+  },
+  {
+    "nombre": "Khaki",
+    "catalogo": "#f1e"
+  },
+  {
+    "nombre": "Orange",
+    "catalogo": "#fad"
+  },
+  {
+    "nombre": "Purple",
+    "catalogo": "#742"
+  },
+  {
+    "nombre": "Teal",
+    "catalogo": "#d32"
+  },
+  {
+    "nombre": "Fuscia",
+    "catalogo": "#b2a"
+  },
+  {
+    "nombre": "Purple",
+    "catalogo": "#0b1"
+  },
+  {
+    "nombre": "Pink",
+    "catalogo": "#76f"
+  },
+  {
+    "nombre": "Mauv",
+    "catalogo": "#c22"
+  },
+  {
+    "nombre": "Indigo",
+    "catalogo": "#224"
+  },
+  {
+    "nombre": "Blue",
+    "catalogo": "#1b0"
+  },
+  {
+    "nombre": "Mauv",
+    "catalogo": "#aa4"
+  },
+  {
+    "nombre": "Turquoise",
+    "catalogo": "#50a"
+  },
+  {
+    "nombre": "Yellow",
+    "catalogo": "#82b"
+  },
+  {
+    "nombre": "Orange",
+    "catalogo": "#09b"
+  },
+  {
+    "nombre": "Turquoise",
+    "catalogo": "#ae3"
+  },
+  {
+    "nombre": "Green",
+    "catalogo": "#2e0"
+  },
+  {
+    "nombre": "Fuscia",
+    "catalogo": "#a23"
+  },
+  {
+    "nombre": "Crimson",
+    "catalogo": "#861"
+  },
+  {
+    "nombre": "Aquamarine",
+    "catalogo": "#024"
+  },
+  {
+    "nombre": "Turquoise",
+    "catalogo": "#7f2"
+  },
+  {
+    "nombre": "Goldenrod",
+    "catalogo": "#371"
+  },
+  {
+    "nombre": "Indigo",
+    "catalogo": "#88a"
+  },
+  {
+    "nombre": "Purple",
+    "catalogo": "#0d4"
+  },
+  {
+    "nombre": "Puce",
+    "catalogo": "#aff"
+  },
+  {
+    "nombre": "Puce",
+    "catalogo": "#d94"
+  },
+  {
+    "nombre": "Goldenrod",
+    "catalogo": "#2ff"
+  },
+  {
+    "nombre": "Maroon",
+    "catalogo": "#cc4"
+  },
+  {
+    "nombre": "Blue",
+    "catalogo": "#775"
+  },
+  {
+    "nombre": "Crimson",
+    "catalogo": "#cb1"
+  },
+  {
+    "nombre": "Fuscia",
+    "catalogo": "#000"
+  },
+  {
+    "nombre": "Blue",
+    "catalogo": "#bad"
+  },
+  {
+    "nombre": "Orange",
+    "catalogo": "#ba5"
+  },
+  {
+    "nombre": "Maroon",
+    "catalogo": "#43e"
+  },
+  {
+    "nombre": "Yellow",
+    "catalogo": "#c2a"
+  },
+  {
+    "nombre": "Yellow",
+    "catalogo": "#59a"
+  },
+  {
+    "nombre": "Violet",
+    "catalogo": "#af1"
+  },
+  {
+    "nombre": "Maroon",
+    "catalogo": "#4b4"
+  },
+  {
+    "nombre": "Mauv",
+    "catalogo": "#b13"
+  },
+  {
+    "nombre": "Aquamarine",
+    "catalogo": "#884"
+  },
+  {
+    "nombre": "Red",
+    "catalogo": "#67d"
+  },
+  {
+    "nombre": "Puce",
+    "catalogo": "#b8c"
+  },
+  {
+    "nombre": "Crimson",
+    "catalogo": "#a93"
+  },
+  {
+    "nombre": "Blue",
+    "catalogo": "#f42"
+  },
+  {
+    "nombre": "Indigo",
+    "catalogo": "#ac0"
+  },
+  {
+    "nombre": "Blue",
+    "catalogo": "#72b"
+  },
+  {
+    "nombre": "Purple",
+    "catalogo": "#7db"
+  },
+  {
+    "nombre": "Teal",
+    "catalogo": "#8f3"
+  },
+  {
+    "nombre": "Turquoise",
+    "catalogo": "#77b"
+  },
+  {
+    "nombre": "Green",
+    "catalogo": "#3f9"
+  },
+  {
+    "nombre": "Goldenrod",
+    "catalogo": "#f21"
+  },
+  {
+    "nombre": "Violet",
+    "catalogo": "#019"
+  },
+  {
+    "nombre": "Blue",
+    "catalogo": "#ca3"
+  },
+  {
+    "nombre": "Crimson",
+    "catalogo": "#f46"
+  },
+  {
+    "nombre": "Turquoise",
+    "catalogo": "#dae"
+  },
+  {
+    "nombre": "Yellow",
+    "catalogo": "#83c"
+  },
+  {
+    "nombre": "Puce",
+    "catalogo": "#521"
+  },
+  {
+    "nombre": "Violet",
+    "catalogo": "#fe1"
+  },
+  {
+    "nombre": "Khaki",
+    "catalogo": "#dd2"
+  },
+  {
+    "nombre": "Khaki",
+    "catalogo": "#ddc"
+  },
+  {
+    "nombre": "Violet",
+    "catalogo": "#172"
+  },
+  {
+    "nombre": "Puce",
+    "catalogo": "#ee4"
+  },
+  {
+    "nombre": "Maroon",
+    "catalogo": "#618"
+  },
+  {
+    "nombre": "Green",
+    "catalogo": "#281"
+  },
+  {
+    "nombre": "Red",
+    "catalogo": "#17a"
+  },
+  {
+    "nombre": "Puce",
+    "catalogo": "#5d8"
+  },
+  {
+    "nombre": "Puce",
+    "catalogo": "#db7"
+  },
+  {
+    "nombre": "Goldenrod",
+    "catalogo": "#85a"
+  },
+  {
+    "nombre": "Violet",
+    "catalogo": "#7c5"
+  },
+  {
+    "nombre": "Fuscia",
+    "catalogo": "#113"
+  },
+  {
+    "nombre": "Puce",
+    "catalogo": "#f5a"
+  },
+  {
+    "nombre": "Green",
+    "catalogo": "#442"
+  },
+  {
+    "nombre": "Violet",
+    "catalogo": "#a80"
+  },
+  {
+    "nombre": "Fuscia",
+    "catalogo": "#74d"
+  },
+  {
+    "nombre": "Violet",
+    "catalogo": "#79a"
+  },
+  {
+    "nombre": "Red",
+    "catalogo": "#ef2"
+  },
+  {
+    "nombre": "Pink",
+    "catalogo": "#e19"
+  },
+  {
+    "nombre": "Pink",
+    "catalogo": "#c9f"
+  },
+  {
+    "nombre": "Fuscia",
+    "catalogo": "#450"
+  },
+  {
+    "nombre": "Purple",
+    "catalogo": "#b8d"
+  },
+  {
+    "nombre": "Green",
+    "catalogo": "#7cf"
+  },
+  {
+    "nombre": "Fuscia",
+    "catalogo": "#e13"
+  },
+  {
+    "nombre": "Indigo",
+    "catalogo": "#ad9"
+  },
+  {
+    "nombre": "Puce",
+    "catalogo": "#1c3"
+  },
+  {
+    "nombre": "Green",
+    "catalogo": "#45f"
+  },
+  {
+    "nombre": "Yellow",
+    "catalogo": "#407"
+  },
+  {
+    "nombre": "Maroon",
+    "catalogo": "#209"
+  },
+  {
+    "nombre": "Goldenrod",
+    "catalogo": "#5dd"
+  },
+  {
+    "nombre": "Mauv",
+    "catalogo": "#a01"
+  },
+  {
+    "nombre": "Yellow",
+    "catalogo": "#11c"
+  },
+  {
+    "nombre": "Maroon",
+    "catalogo": "#560"
+  },
+  {
+    "nombre": "Green",
+    "catalogo": "#b4b"
+  },
+  {
+    "nombre": "Khaki",
+    "catalogo": "#5c6"
+  },
+  {
+    "nombre": "Purple",
+    "catalogo": "#0f8"
+  },
+  {
+    "nombre": "Orange",
+    "catalogo": "#f1f"
+  },
+  {
+    "nombre": "Violet",
+    "catalogo": "#bbc"
+  },
+  {
+    "nombre": "Purple",
+    "catalogo": "#59b"
+  },
+  {
+    "nombre": "Purple",
+    "catalogo": "#eae"
+  },
+  {
+    "nombre": "Pink",
+    "catalogo": "#7f7"
+  },
+  {
+    "nombre": "Goldenrod",
+    "catalogo": "#b40"
+  },
+  {
+    "nombre": "Purple",
+    "catalogo": "#725"
+  },
+  {
+    "nombre": "Blue",
+    "catalogo": "#cd3"
+  },
+  {
+    "nombre": "Turquoise",
+    "catalogo": "#445"
+  },
+  {
+    "nombre": "Violet",
+    "catalogo": "#fc6"
+  },
+  {
+    "nombre": "Violet",
+    "catalogo": "#abb"
+  },
+  {
+    "nombre": "Fuscia",
+    "catalogo": "#ec3"
+  },
+  {
+    "nombre": "Puce",
+    "catalogo": "#6a7"
+  },
+  {
+    "nombre": "Crimson",
+    "catalogo": "#3ab"
+  },
+  {
+    "nombre": "Blue",
+    "catalogo": "#722"
+  },
+  {
+    "nombre": "Fuscia",
+    "catalogo": "#984"
+  },
+  {
+    "nombre": "Khaki",
+    "catalogo": "#b24"
+  },
+  {
+    "nombre": "Purple",
+    "catalogo": "#42b"
+  },
+  {
+    "nombre": "Blue",
+    "catalogo": "#abc"
+  },
+  {
+    "nombre": "Puce",
+    "catalogo": "#818"
+  },
+  {
+    "nombre": "Red",
+    "catalogo": "#1e6"
+  },
+  {
+    "nombre": "Indigo",
+    "catalogo": "#3d3"
+  },
+  {
+    "nombre": "Orange",
+    "catalogo": "#276"
+  },
+  {
+    "nombre": "Maroon",
+    "catalogo": "#de9"
+  },
+  {
+    "nombre": "Red",
+    "catalogo": "#039"
+  },
+  {
+    "nombre": "Khaki",
+    "catalogo": "#6cc"
+  },
+  {
+    "nombre": "Yellow",
+    "catalogo": "#b5c"
+  },
+  {
+    "nombre": "Maroon",
+    "catalogo": "#fb7"
+  },
+  {
+    "nombre": "Goldenrod",
+    "catalogo": "#706"
+  },
+  {
+    "nombre": "Yellow",
+    "catalogo": "#5f0"
+  },
+  {
+    "nombre": "Teal",
+    "catalogo": "#7c4"
+  },
+  {
+    "nombre": "Orange",
+    "catalogo": "#221"
+  },
+  {
+    "nombre": "Fuscia",
+    "catalogo": "#730"
+  },
+  {
+    "nombre": "Red",
+    "catalogo": "#68c"
+  },
+  {
+    "nombre": "Red",
+    "catalogo": "#480"
+  },
+  {
+    "nombre": "Puce",
+    "catalogo": "#ac9"
+  },
+  {
+    "nombre": "Maroon",
+    "catalogo": "#efc"
+  },
+  {
+    "nombre": "Turquoise",
+    "catalogo": "#ad5"
+  },
+  {
+    "nombre": "Goldenrod",
+    "catalogo": "#426"
+  },
+  {
+    "nombre": "Puce",
+    "catalogo": "#408"
+  },
+  {
+    "nombre": "Violet",
+    "catalogo": "#c39"
+  },
+  {
+    "nombre": "Blue",
+    "catalogo": "#f05"
+  },
+  {
+    "nombre": "Crimson",
+    "catalogo": "#d7a"
+  },
+  {
+    "nombre": "Maroon",
+    "catalogo": "#f16"
+  },
+  {
+    "nombre": "Goldenrod",
+    "catalogo": "#a1d"
+  },
+  {
+    "nombre": "Purple",
+    "catalogo": "#2df"
+  },
+  {
+    "nombre": "Purple",
+    "catalogo": "#441"
+  },
+  {
+    "nombre": "Blue",
+    "catalogo": "#727"
+  },
+  {
+    "nombre": "Khaki",
+    "catalogo": "#d05"
+  },
+  {
+    "nombre": "Purple",
+    "catalogo": "#72e"
+  },
+  {
+    "nombre": "Green",
+    "catalogo": "#4ef"
+  },
+  {
+    "nombre": "Yellow",
+    "catalogo": "#40e"
+  },
+  {
+    "nombre": "Aquamarine",
+    "catalogo": "#8dd"
+  },
+  {
+    "nombre": "Violet",
+    "catalogo": "#e7c"
+  },
+  {
+    "nombre": "Khaki",
+    "catalogo": "#0d2"
+  },
+  {
+    "nombre": "Teal",
+    "catalogo": "#7cf"
+  },
+  {
+    "nombre": "Puce",
+    "catalogo": "#0c4"
+  },
+  {
+    "nombre": "Red",
+    "catalogo": "#d8d"
+  },
+  {
+    "nombre": "Mauv",
+    "catalogo": "#3af"
+  },
+  {
+    "nombre": "Crimson",
+    "catalogo": "#e96"
+  },
+  {
+    "nombre": "Teal",
+    "catalogo": "#5b1"
+  },
+  {
+    "nombre": "Indigo",
+    "catalogo": "#b9f"
+  },
+  {
+    "nombre": "Violet",
+    "catalogo": "#a7e"
+  },
+  {
+    "nombre": "Purple",
+    "catalogo": "#468"
+  },
+  {
+    "nombre": "Yellow",
+    "catalogo": "#25f"
+  },
+  {
+    "nombre": "Fuscia",
+    "catalogo": "#512"
+  },
+  {
+    "nombre": "Goldenrod",
+    "catalogo": "#f29"
+  },
+  {
+    "nombre": "Mauv",
+    "catalogo": "#bab"
+  },
+  {
+    "nombre": "Crimson",
+    "catalogo": "#5b0"
+  },
+  {
+    "nombre": "Fuscia",
+    "catalogo": "#9a4"
+  },
+  {
+    "nombre": "Blue",
+    "catalogo": "#30a"
+  },
+  {
+    "nombre": "Blue",
+    "catalogo": "#104"
+  },
+  {
+    "nombre": "Fuscia",
+    "catalogo": "#c6a"
+  },
+  {
+    "nombre": "Indigo",
+    "catalogo": "#603"
+  },
+  {
+    "nombre": "Purple",
+    "catalogo": "#5a3"
+  },
+  {
+    "nombre": "Green",
+    "catalogo": "#60e"
+  },
+  {
+    "nombre": "Crimson",
+    "catalogo": "#8bb"
+  },
+  {
+    "nombre": "Red",
+    "catalogo": "#d29"
+  },
+  {
+    "nombre": "Maroon",
+    "catalogo": "#bbf"
+  },
+  {
+    "nombre": "Teal",
+    "catalogo": "#c7f"
+  },
+  {
+    "nombre": "Aquamarine",
+    "catalogo": "#886"
+  },
+  {
+    "nombre": "Blue",
+    "catalogo": "#c6e"
+  },
+  {
+    "nombre": "Orange",
+    "catalogo": "#163"
+  },
+  {
+    "nombre": "Maroon",
+    "catalogo": "#76a"
+  },
+  {
+    "nombre": "Turquoise",
+    "catalogo": "#1e9"
+  },
+  {
+    "nombre": "Blue",
+    "catalogo": "#6b4"
+  },
+  {
+    "nombre": "Orange",
+    "catalogo": "#7d6"
+  },
+  {
+    "nombre": "Turquoise",
+    "catalogo": "#4a0"
+  },
+  {
+    "nombre": "Mauv",
+    "catalogo": "#5e0"
+  },
+  {
+    "nombre": "Green",
+    "catalogo": "#7cf"
+  },
+  {
+    "nombre": "Purple",
+    "catalogo": "#072"
+  },
+  {
+    "nombre": "Aquamarine",
+    "catalogo": "#fe7"
+  },
+  {
+    "nombre": "Orange",
+    "catalogo": "#d3f"
+  },
+  {
+    "nombre": "Turquoise",
+    "catalogo": "#52d"
+  },
+  {
+    "nombre": "Yellow",
+    "catalogo": "#5be"
+  },
+  {
+    "nombre": "Teal",
+    "catalogo": "#a1a"
+  },
+  {
+    "nombre": "Aquamarine",
+    "catalogo": "#fb0"
+  },
+  {
+    "nombre": "Purple",
+    "catalogo": "#f0d"
+  },
+  {
+    "nombre": "Orange",
+    "catalogo": "#a9e"
+  },
+  {
+    "nombre": "Teal",
+    "catalogo": "#ad7"
+  },
+  {
+    "nombre": "Purple",
+    "catalogo": "#3c7"
+  },
+  {
+    "nombre": "Orange",
+    "catalogo": "#d71"
+  },
+  {
+    "nombre": "Blue",
+    "catalogo": "#f19"
+  },
+  {
+    "nombre": "Pink",
+    "catalogo": "#1f5"
+  },
+  {
+    "nombre": "Goldenrod",
+    "catalogo": "#e1a"
+  },
+  {
+    "nombre": "Fuscia",
+    "catalogo": "#408"
+  },
+  {
+    "nombre": "Blue",
+    "catalogo": "#836"
+  },
+  {
+    "nombre": "Purple",
+    "catalogo": "#5ac"
+  },
+  {
+    "nombre": "Indigo",
+    "catalogo": "#b9e"
+  },
+  {
+    "nombre": "Pink",
+    "catalogo": "#7ed"
+  },
+  {
+    "nombre": "Purple",
+    "catalogo": "#742"
+  },
+  {
+    "nombre": "Maroon",
+    "catalogo": "#a0b"
+  },
+  {
+    "nombre": "Crimson",
+    "catalogo": "#9d1"
+  },
+  {
+    "nombre": "Yellow",
+    "catalogo": "#366"
+  },
+  {
+    "nombre": "Orange",
+    "catalogo": "#876"
+  },
+  {
+    "nombre": "Indigo",
+    "catalogo": "#d76"
+  },
+  {
+    "nombre": "Khaki",
+    "catalogo": "#27d"
+  },
+  {
+    "nombre": "Red",
+    "catalogo": "#a6a"
+  },
+  {
+    "nombre": "Blue",
+    "catalogo": "#064"
+  },
+  {
+    "nombre": "Khaki",
+    "catalogo": "#4c7"
+  },
+  {
+    "nombre": "Teal",
+    "catalogo": "#20e"
+  },
+  {
+    "nombre": "Purple",
+    "catalogo": "#f75"
+  },
+  {
+    "nombre": "Indigo",
+    "catalogo": "#bee"
+  },
+  {
+    "nombre": "Indigo",
+    "catalogo": "#b7d"
+  },
+  {
+    "nombre": "Aquamarine",
+    "catalogo": "#5fa"
+  },
+  {
+    "nombre": "Violet",
+    "catalogo": "#d8c"
+  },
+  {
+    "nombre": "Yellow",
+    "catalogo": "#fa4"
+  },
+  {
+    "nombre": "Goldenrod",
+    "catalogo": "#32f"
+  },
+  {
+    "nombre": "Red",
+    "catalogo": "#f29"
+  },
+  {
+    "nombre": "Goldenrod",
+    "catalogo": "#495"
+  },
+  {
+    "nombre": "Puce",
+    "catalogo": "#c55"
+  },
+  {
+    "nombre": "Pink",
+    "catalogo": "#001"
+  },
+  {
+    "nombre": "Pink",
+    "catalogo": "#b6f"
+  },
+  {
+    "nombre": "Puce",
+    "catalogo": "#135"
+  },
+  {
+    "nombre": "Khaki",
+    "catalogo": "#b64"
+  },
+  {
+    "nombre": "Indigo",
+    "catalogo": "#d22"
+  },
+  {
+    "nombre": "Yellow",
+    "catalogo": "#4eb"
+  },
+  {
+    "nombre": "Red",
+    "catalogo": "#1e6"
+  },
+  {
+    "nombre": "Pink",
+    "catalogo": "#e9e"
+  },
+  {
+    "nombre": "Maroon",
+    "catalogo": "#881"
+  },
+  {
+    "nombre": "Puce",
+    "catalogo": "#bf0"
+  },
+  {
+    "nombre": "Teal",
+    "catalogo": "#d87"
+  },
+  {
+    "nombre": "Aquamarine",
+    "catalogo": "#52c"
+  },
+  {
+    "nombre": "Blue",
+    "catalogo": "#caa"
+  },
+  {
+    "nombre": "Teal",
+    "catalogo": "#ff0"
+  },
+  {
+    "nombre": "Purple",
+    "catalogo": "#0bb"
+  },
+  {
+    "nombre": "Fuscia",
+    "catalogo": "#fa6"
+  },
+  {
+    "nombre": "Teal",
+    "catalogo": "#806"
+  },
+  {
+    "nombre": "Pink",
+    "catalogo": "#a24"
+  },
+  {
+    "nombre": "Teal",
+    "catalogo": "#9a5"
+  },
+  {
+    "nombre": "Orange",
+    "catalogo": "#292"
+  },
+  {
+    "nombre": "Fuscia",
+    "catalogo": "#0df"
+  },
+  {
+    "nombre": "Turquoise",
+    "catalogo": "#287"
+  },
+  {
+    "nombre": "Violet",
+    "catalogo": "#f2a"
+  },
+  {
+    "nombre": "Crimson",
+    "catalogo": "#da5"
+  },
+  {
+    "nombre": "Teal",
+    "catalogo": "#0ad"
+  },
+  {
+    "nombre": "Orange",
+    "catalogo": "#a5f"
+  },
+  {
+    "nombre": "Blue",
+    "catalogo": "#bfd"
+  },
+  {
+    "nombre": "Red",
+    "catalogo": "#f77"
+  },
+  {
+    "nombre": "Turquoise",
+    "catalogo": "#772"
+  },
+  {
+    "nombre": "Mauv",
+    "catalogo": "#b0a"
+  },
+  {
+    "nombre": "Mauv",
+    "catalogo": "#4c5"
+  },
+  {
+    "nombre": "Khaki",
+    "catalogo": "#29c"
+  },
+  {
+    "nombre": "Maroon",
+    "catalogo": "#4ee"
+  },
+  {
+    "nombre": "Maroon",
+    "catalogo": "#30c"
+  },
+  {
+    "nombre": "Pink",
+    "catalogo": "#aae"
+  },
+  {
+    "nombre": "Crimson",
+    "catalogo": "#741"
+  },
+  {
+    "nombre": "Goldenrod",
+    "catalogo": "#5e0"
+  },
+  {
+    "nombre": "Green",
+    "catalogo": "#b10"
+  },
+  {
+    "nombre": "Teal",
+    "catalogo": "#375"
+  },
+  {
+    "nombre": "Purple",
+    "catalogo": "#4a7"
+  },
+  {
+    "nombre": "Goldenrod",
+    "catalogo": "#f72"
+  },
+  {
+    "nombre": "Pink",
+    "catalogo": "#103"
+  },
+  {
+    "nombre": "Green",
+    "catalogo": "#416"
+  },
+  {
+    "nombre": "Turquoise",
+    "catalogo": "#896"
+  },
+  {
+    "nombre": "Teal",
+    "catalogo": "#ac2"
+  },
+  {
+    "nombre": "Puce",
+    "catalogo": "#9a2"
+  },
+  {
+    "nombre": "Puce",
+    "catalogo": "#697"
+  },
+  {
+    "nombre": "Aquamarine",
+    "catalogo": "#308"
+  },
+  {
+    "nombre": "Crimson",
+    "catalogo": "#1e5"
+  },
+  {
+    "nombre": "Indigo",
+    "catalogo": "#f22"
+  },
+  {
+    "nombre": "Puce",
+    "catalogo": "#7ba"
+  },
+  {
+    "nombre": "Khaki",
+    "catalogo": "#bf7"
+  },
+  {
+    "nombre": "Fuscia",
+    "catalogo": "#afc"
+  },
+  {
+    "nombre": "Mauv",
+    "catalogo": "#da6"
+  },
+  {
+    "nombre": "Maroon",
+    "catalogo": "#c3e"
+  },
+  {
+    "nombre": "Turquoise",
+    "catalogo": "#460"
+  },
+  {
+    "nombre": "Mauv",
+    "catalogo": "#b93"
+  },
+  {
+    "nombre": "Aquamarine",
+    "catalogo": "#71b"
+  },
+  {
+    "nombre": "Teal",
+    "catalogo": "#bfa"
+  },
+  {
+    "nombre": "Green",
+    "catalogo": "#249"
+  },
+  {
+    "nombre": "Goldenrod",
+    "catalogo": "#2c2"
+  },
+  {
+    "nombre": "Yellow",
+    "catalogo": "#5ce"
+  },
+  {
+    "nombre": "Red",
+    "catalogo": "#edf"
+  },
+  {
+    "nombre": "Yellow",
+    "catalogo": "#4c3"
+  },
+  {
+    "nombre": "Orange",
+    "catalogo": "#a57"
+  },
+  {
+    "nombre": "Goldenrod",
+    "catalogo": "#774"
+  },
+  {
+    "nombre": "Aquamarine",
+    "catalogo": "#f5d"
+  },
+  {
+    "nombre": "Indigo",
+    "catalogo": "#4b1"
+  },
+  {
+    "nombre": "Green",
+    "catalogo": "#10b"
+  },
+  {
+    "nombre": "Red",
+    "catalogo": "#bf9"
+  },
+  {
+    "nombre": "Blue",
+    "catalogo": "#533"
+  },
+  {
+    "nombre": "Yellow",
+    "catalogo": "#3ff"
+  },
+  {
+    "nombre": "Red",
+    "catalogo": "#0af"
+  },
+  {
+    "nombre": "Red",
+    "catalogo": "#eda"
+  },
+  {
+    "nombre": "Violet",
+    "catalogo": "#1e2"
+  },
+  {
+    "nombre": "Orange",
+    "catalogo": "#22c"
+  },
+  {
+    "nombre": "Maroon",
+    "catalogo": "#334"
+  },
+  {
+    "nombre": "Red",
+    "catalogo": "#e1e"
+  },
+  {
+    "nombre": "Crimson",
+    "catalogo": "#b5f"
+  },
+  {
+    "nombre": "Aquamarine",
+    "catalogo": "#e4a"
+  },
+  {
+    "nombre": "Khaki",
+    "catalogo": "#84e"
+  },
+  {
+    "nombre": "Violet",
+    "catalogo": "#917"
+  },
+  {
+    "nombre": "Red",
+    "catalogo": "#35d"
+  },
+  {
+    "nombre": "Khaki",
+    "catalogo": "#b67"
+  },
+  {
+    "nombre": "Yellow",
+    "catalogo": "#fa5"
+  },
+  {
+    "nombre": "Red",
+    "catalogo": "#665"
+  },
+  {
+    "nombre": "Purple",
+    "catalogo": "#b9a"
+  },
+  {
+    "nombre": "Fuscia",
+    "catalogo": "#3bc"
+  },
+  {
+    "nombre": "Fuscia",
+    "catalogo": "#328"
+  },
+  {
+    "nombre": "Puce",
+    "catalogo": "#a40"
+  },
+  {
+    "nombre": "Pink",
+    "catalogo": "#01d"
+  },
+  {
+    "nombre": "Goldenrod",
+    "catalogo": "#466"
+  },
+  {
+    "nombre": "Green",
+    "catalogo": "#0f3"
+  },
+  {
+    "nombre": "Aquamarine",
+    "catalogo": "#231"
+  },
+  {
+    "nombre": "Violet",
+    "catalogo": "#0e8"
+  },
+  {
+    "nombre": "Khaki",
+    "catalogo": "#284"
+  },
+  {
+    "nombre": "Violet",
+    "catalogo": "#52b"
+  },
+  {
+    "nombre": "Green",
+    "catalogo": "#3bc"
+  },
+  {
+    "nombre": "Aquamarine",
+    "catalogo": "#8e4"
+  },
+  {
+    "nombre": "Goldenrod",
+    "catalogo": "#9e3"
+  },
+  {
+    "nombre": "Aquamarine",
+    "catalogo": "#8ff"
+  },
+  {
+    "nombre": "Puce",
+    "catalogo": "#02a"
+  },
+  {
+    "nombre": "Red",
+    "catalogo": "#8db"
+  },
+  {
+    "nombre": "Green",
+    "catalogo": "#6ad"
+  },
+  {
+    "nombre": "Mauv",
+    "catalogo": "#562"
+  },
+  {
+    "nombre": "Crimson",
+    "catalogo": "#3b4"
+  },
+  {
+    "nombre": "Teal",
+    "catalogo": "#e79"
+  },
+  {
+    "nombre": "Purple",
+    "catalogo": "#8c3"
+  },
+  {
+    "nombre": "Purple",
+    "catalogo": "#a70"
+  },
+  {
+    "nombre": "Crimson",
+    "catalogo": "#c15"
+  },
+  {
+    "nombre": "Yellow",
+    "catalogo": "#e61"
+  },
+  {
+    "nombre": "Violet",
+    "catalogo": "#8a1"
+  },
+  {
+    "nombre": "Maroon",
+    "catalogo": "#a04"
+  },
+  {
+    "nombre": "Green",
+    "catalogo": "#d36"
+  },
+  {
+    "nombre": "Purple",
+    "catalogo": "#397"
+  },
+  {
+    "nombre": "Mauv",
+    "catalogo": "#d06"
+  },
+  {
+    "nombre": "Yellow",
+    "catalogo": "#f10"
+  },
+  {
+    "nombre": "Violet",
+    "catalogo": "#343"
+  },
+  {
+    "nombre": "Crimson",
+    "catalogo": "#175"
+  },
+  {
+    "nombre": "Goldenrod",
+    "catalogo": "#580"
+  },
+  {
+    "nombre": "Goldenrod",
+    "catalogo": "#0b8"
+  },
+  {
+    "nombre": "Violet",
+    "catalogo": "#f9a"
+  },
+  {
+    "nombre": "Teal",
+    "catalogo": "#57a"
+  },
+  {
+    "nombre": "Mauv",
+    "catalogo": "#4a6"
+  },
+  {
+    "nombre": "Red",
+    "catalogo": "#5bc"
+  },
+  {
+    "nombre": "Orange",
+    "catalogo": "#744"
+  },
+  {
+    "nombre": "Crimson",
+    "catalogo": "#404"
+  },
+  {
+    "nombre": "Violet",
+    "catalogo": "#f3d"
+  },
+  {
+    "nombre": "Pink",
+    "catalogo": "#753"
+  },
+  {
+    "nombre": "Yellow",
+    "catalogo": "#670"
+  },
+  {
+    "nombre": "Maroon",
+    "catalogo": "#052"
+  },
+  {
+    "nombre": "Fuscia",
+    "catalogo": "#2d3"
+  },
+  {
+    "nombre": "Aquamarine",
+    "catalogo": "#8af"
+  },
+  {
+    "nombre": "Goldenrod",
+    "catalogo": "#e68"
+  },
+  {
+    "nombre": "Orange",
+    "catalogo": "#3c3"
+  },
+  {
+    "nombre": "Goldenrod",
+    "catalogo": "#024"
+  },
+  {
+    "nombre": "Pink",
+    "catalogo": "#d51"
+  },
+  {
+    "nombre": "Purple",
+    "catalogo": "#9f3"
+  },
+  {
+    "nombre": "Fuscia",
+    "catalogo": "#9e2"
+  },
+  {
+    "nombre": "Indigo",
+    "catalogo": "#6c2"
+  },
+  {
+    "nombre": "Green",
+    "catalogo": "#fc7"
+  },
+  {
+    "nombre": "Violet",
+    "catalogo": "#b01"
+  },
+  {
+    "nombre": "Orange",
+    "catalogo": "#68a"
+  },
+  {
+    "nombre": "Green",
+    "catalogo": "#032"
+  },
+  {
+    "nombre": "Crimson",
+    "catalogo": "#f4c"
+  },
+  {
+    "nombre": "Fuscia",
+    "catalogo": "#774"
+  },
+  {
+    "nombre": "Violet",
+    "catalogo": "#33a"
+  },
+  {
+    "nombre": "Green",
+    "catalogo": "#687"
+  },
+  {
+    "nombre": "Goldenrod",
+    "catalogo": "#171"
+  },
+  {
+    "nombre": "Red",
+    "catalogo": "#5fd"
+  },
+  {
+    "nombre": "Red",
+    "catalogo": "#675"
+  },
+  {
+    "nombre": "Violet",
+    "catalogo": "#a53"
+  },
+  {
+    "nombre": "Puce",
+    "catalogo": "#495"
+  },
+  {
+    "nombre": "Crimson",
+    "catalogo": "#08e"
+  },
+  {
+    "nombre": "Orange",
+    "catalogo": "#0b1"
+  },
+  {
+    "nombre": "Orange",
+    "catalogo": "#953"
+  },
+  {
+    "nombre": "Turquoise",
+    "catalogo": "#28c"
+  },
+  {
+    "nombre": "Blue",
+    "catalogo": "#f98"
+  },
+  {
+    "nombre": "Turquoise",
+    "catalogo": "#b78"
+  },
+  {
+    "nombre": "Maroon",
+    "catalogo": "#536"
+  },
+  {
+    "nombre": "Puce",
+    "catalogo": "#f1d"
+  },
+  {
+    "nombre": "Maroon",
+    "catalogo": "#1ed"
+  },
+  {
+    "nombre": "Aquamarine",
+    "catalogo": "#85c"
+  },
+  {
+    "nombre": "Goldenrod",
+    "catalogo": "#ea7"
+  },
+  {
+    "nombre": "Blue",
+    "catalogo": "#1f6"
+  },
+  {
+    "nombre": "Puce",
+    "catalogo": "#e9a"
+  },
+  {
+    "nombre": "Yellow",
+    "catalogo": "#e94"
+  },
+  {
+    "nombre": "Fuscia",
+    "catalogo": "#81a"
+  },
+  {
+    "nombre": "Indigo",
+    "catalogo": "#ad0"
+  },
+  {
+    "nombre": "Mauv",
+    "catalogo": "#f3f"
+  },
+  {
+    "nombre": "Turquoise",
+    "catalogo": "#f72"
+  },
+  {
+    "nombre": "Puce",
+    "catalogo": "#51c"
+  },
+  {
+    "nombre": "Khaki",
+    "catalogo": "#438"
+  },
+  {
+    "nombre": "Purple",
+    "catalogo": "#9d1"
+  },
+  {
+    "nombre": "Indigo",
+    "catalogo": "#674"
+  },
+  {
+    "nombre": "Khaki",
+    "catalogo": "#00f"
+  },
+  {
+    "nombre": "Blue",
+    "catalogo": "#918"
+  },
+  {
+    "nombre": "Khaki",
+    "catalogo": "#807"
+  },
+  {
+    "nombre": "Maroon",
+    "catalogo": "#cc6"
+  },
+  {
+    "nombre": "Blue",
+    "catalogo": "#a11"
+  },
+  {
+    "nombre": "Maroon",
+    "catalogo": "#0b6"
+  },
+  {
+    "nombre": "Red",
+    "catalogo": "#619"
+  },
+  {
+    "nombre": "Khaki",
+    "catalogo": "#9c2"
+  },
+  {
+    "nombre": "Fuscia",
+    "catalogo": "#4b6"
+  },
+  {
+    "nombre": "Crimson",
+    "catalogo": "#e66"
+  },
+  {
+    "nombre": "Orange",
+    "catalogo": "#5df"
+  },
+  {
+    "nombre": "Crimson",
+    "catalogo": "#0f9"
+  },
+  {
+    "nombre": "Indigo",
+    "catalogo": "#c9a"
+  },
+  {
+    "nombre": "Maroon",
+    "catalogo": "#46b"
+  },
+  {
+    "nombre": "Green",
+    "catalogo": "#e89"
+  },
+  {
+    "nombre": "Goldenrod",
+    "catalogo": "#887"
+  },
+  {
+    "nombre": "Blue",
+    "catalogo": "#830"
+  },
+  {
+    "nombre": "Blue",
+    "catalogo": "#37a"
+  },
+  {
+    "nombre": "Puce",
+    "catalogo": "#ea5"
+  },
+  {
+    "nombre": "Turquoise",
+    "catalogo": "#ce6"
+  },
+  {
+    "nombre": "Khaki",
+    "catalogo": "#e81"
+  },
+  {
+    "nombre": "Red",
+    "catalogo": "#85e"
+  },
+  {
+    "nombre": "Red",
+    "catalogo": "#d58"
+  },
+  {
+    "nombre": "Goldenrod",
+    "catalogo": "#18a"
+  },
+  {
+    "nombre": "Maroon",
+    "catalogo": "#876"
+  },
+  {
+    "nombre": "Teal",
+    "catalogo": "#886"
+  },
+  {
+    "nombre": "Purple",
+    "catalogo": "#855"
+  },
+  {
+    "nombre": "Blue",
+    "catalogo": "#35b"
+  },
+  {
+    "nombre": "Red",
+    "catalogo": "#9b6"
+  },
+  {
+    "nombre": "Violet",
+    "catalogo": "#18c"
+  },
+  {
+    "nombre": "Goldenrod",
+    "catalogo": "#10a"
+  },
+  {
+    "nombre": "Maroon",
+    "catalogo": "#314"
+  },
+  {
+    "nombre": "Khaki",
+    "catalogo": "#06c"
+  },
+  {
+    "nombre": "Aquamarine",
+    "catalogo": "#538"
+  },
+  {
+    "nombre": "Red",
+    "catalogo": "#829"
+  },
+  {
+    "nombre": "Indigo",
+    "catalogo": "#269"
+  },
+  {
+    "nombre": "Purple",
+    "catalogo": "#318"
+  },
+  {
+    "nombre": "Mauv",
+    "catalogo": "#a17"
+  },
+  {
+    "nombre": "Blue",
+    "catalogo": "#c2e"
+  },
+  {
+    "nombre": "Khaki",
+    "catalogo": "#23f"
+  },
+  {
+    "nombre": "Turquoise",
+    "catalogo": "#bca"
+  },
+  {
+    "nombre": "Maroon",
+    "catalogo": "#0aa"
+  },
+  {
+    "nombre": "Teal",
+    "catalogo": "#c9f"
+  },
+  {
+    "nombre": "Crimson",
+    "catalogo": "#575"
+  },
+  {
+    "nombre": "Teal",
+    "catalogo": "#267"
+  },
+  {
+    "nombre": "Aquamarine",
+    "catalogo": "#22c"
+  },
+  {
+    "nombre": "Puce",
+    "catalogo": "#699"
+  },
+  {
+    "nombre": "Fuscia",
+    "catalogo": "#f16"
+  },
+  {
+    "nombre": "Turquoise",
+    "catalogo": "#66f"
+  },
+  {
+    "nombre": "Puce",
+    "catalogo": "#44a"
+  },
+  {
+    "nombre": "Yellow",
+    "catalogo": "#1e8"
+  },
+  {
+    "nombre": "Yellow",
+    "catalogo": "#52a"
+  },
+  {
+    "nombre": "Fuscia",
+    "catalogo": "#106"
+  },
+  {
+    "nombre": "Red",
+    "catalogo": "#a92"
+  },
+  {
+    "nombre": "Aquamarine",
+    "catalogo": "#59d"
+  },
+  {
+    "nombre": "Crimson",
+    "catalogo": "#248"
+  },
+  {
+    "nombre": "Khaki",
+    "catalogo": "#46e"
+  },
+  {
+    "nombre": "Orange",
+    "catalogo": "#367"
+  },
+  {
+    "nombre": "Red",
+    "catalogo": "#949"
+  },
+  {
+    "nombre": "Yellow",
+    "catalogo": "#d97"
+  },
+  {
+    "nombre": "Indigo",
+    "catalogo": "#449"
+  },
+  {
+    "nombre": "Violet",
+    "catalogo": "#5df"
+  },
+  {
+    "nombre": "Crimson",
+    "catalogo": "#41a"
+  },
+  {
+    "nombre": "Teal",
+    "catalogo": "#9ef"
+  },
+  {
+    "nombre": "Indigo",
+    "catalogo": "#918"
+  },
+  {
+    "nombre": "Green",
+    "catalogo": "#451"
+  },
+  {
+    "nombre": "Indigo",
+    "catalogo": "#07b"
+  },
+  {
+    "nombre": "Orange",
+    "catalogo": "#d85"
+  },
+  {
+    "nombre": "Indigo",
+    "catalogo": "#e9a"
+  },
+  {
+    "nombre": "Orange",
+    "catalogo": "#7b0"
+  },
+  {
+    "nombre": "Fuscia",
+    "catalogo": "#4d3"
+  },
+  {
+    "nombre": "Khaki",
+    "catalogo": "#ddd"
+  },
+  {
+    "nombre": "Maroon",
+    "catalogo": "#079"
+  },
+  {
+    "nombre": "Teal",
+    "catalogo": "#5a2"
+  },
+  {
+    "nombre": "Aquamarine",
+    "catalogo": "#9ad"
+  },
+  {
+    "nombre": "Khaki",
+    "catalogo": "#7d8"
+  },
+  {
+    "nombre": "Puce",
+    "catalogo": "#298"
+  },
+  {
+    "nombre": "Fuscia",
+    "catalogo": "#20e"
+  },
+  {
+    "nombre": "Aquamarine",
+    "catalogo": "#b12"
+  },
+  {
+    "nombre": "Crimson",
+    "catalogo": "#7cf"
+  },
+  {
+    "nombre": "Goldenrod",
+    "catalogo": "#b77"
+  },
+  {
+    "nombre": "Pink",
+    "catalogo": "#0cb"
+  },
+  {
+    "nombre": "Aquamarine",
+    "catalogo": "#6e8"
+  },
+  {
+    "nombre": "Aquamarine",
+    "catalogo": "#998"
+  },
+  {
+    "nombre": "Red",
+    "catalogo": "#59b"
+  },
+  {
+    "nombre": "Purple",
+    "catalogo": "#6c0"
+  },
+  {
+    "nombre": "Violet",
+    "catalogo": "#97e"
+  },
+  {
+    "nombre": "Turquoise",
+    "catalogo": "#97d"
+  },
+  {
+    "nombre": "Teal",
+    "catalogo": "#13a"
+  },
+  {
+    "nombre": "Mauv",
+    "catalogo": "#768"
+  },
+  {
+    "nombre": "Goldenrod",
+    "catalogo": "#052"
+  },
+  {
+    "nombre": "Violet",
+    "catalogo": "#132"
+  },
+  {
+    "nombre": "Orange",
+    "catalogo": "#738"
+  },
+  {
+    "nombre": "Green",
+    "catalogo": "#6c5"
+  },
+  {
+    "nombre": "Pink",
+    "catalogo": "#671"
+  },
+  {
+    "nombre": "Green",
+    "catalogo": "#579"
+  },
+  {
+    "nombre": "Yellow",
+    "catalogo": "#f79"
+  },
+  {
+    "nombre": "Indigo",
+    "catalogo": "#91a"
+  },
+  {
+    "nombre": "Goldenrod",
+    "catalogo": "#0a2"
+  },
+  {
+    "nombre": "Puce",
+    "catalogo": "#a31"
+  },
+  {
+    "nombre": "Violet",
+    "catalogo": "#efa"
+  },
+  {
+    "nombre": "Violet",
+    "catalogo": "#926"
+  },
+  {
+    "nombre": "Orange",
+    "catalogo": "#d82"
+  },
+  {
+    "nombre": "Turquoise",
+    "catalogo": "#3d3"
+  },
+  {
+    "nombre": "Indigo",
+    "catalogo": "#9b7"
+  },
+  {
+    "nombre": "Pink",
+    "catalogo": "#6eb"
+  },
+  {
+    "nombre": "Green",
+    "catalogo": "#a48"
+  },
+  {
+    "nombre": "Khaki",
+    "catalogo": "#efa"
+  },
+  {
+    "nombre": "Pink",
+    "catalogo": "#c69"
+  },
+  {
+    "nombre": "Mauv",
+    "catalogo": "#57c"
+  },
+  {
+    "nombre": "Violet",
+    "catalogo": "#ca8"
+  },
+  {
+    "nombre": "Green",
+    "catalogo": "#9ed"
+  },
+  {
+    "nombre": "Purple",
+    "catalogo": "#361"
+  },
+  {
+    "nombre": "Teal",
+    "catalogo": "#e03"
+  },
+  {
+    "nombre": "Pink",
+    "catalogo": "#e02"
+  },
+  {
+    "nombre": "Crimson",
+    "catalogo": "#3c5"
+  },
+  {
+    "nombre": "Puce",
+    "catalogo": "#093"
+  },
+  {
+    "nombre": "Fuscia",
+    "catalogo": "#246"
+  },
+  {
+    "nombre": "Indigo",
+    "catalogo": "#a3b"
+  },
+  {
+    "nombre": "Pink",
+    "catalogo": "#cd1"
+  },
+  {
+    "nombre": "Puce",
+    "catalogo": "#16d"
+  },
+  {
+    "nombre": "Khaki",
+    "catalogo": "#03a"
+  },
+  {
+    "nombre": "Maroon",
+    "catalogo": "#0df"
+  },
+  {
+    "nombre": "Turquoise",
+    "catalogo": "#64d"
+  },
+  {
+    "nombre": "Aquamarine",
+    "catalogo": "#4ce"
+  },
+  {
+    "nombre": "Purple",
+    "catalogo": "#956"
+  },
+  {
+    "nombre": "Yellow",
+    "catalogo": "#b55"
+  },
+  {
+    "nombre": "Red",
+    "catalogo": "#acb"
+  },
+  {
+    "nombre": "Orange",
+    "catalogo": "#c71"
+  },
+  {
+    "nombre": "Goldenrod",
+    "catalogo": "#985"
+  },
+  {
+    "nombre": "Fuscia",
+    "catalogo": "#6d7"
+  },
+  {
+    "nombre": "Mauv",
+    "catalogo": "#ee5"
+  },
+  {
+    "nombre": "Red",
+    "catalogo": "#cd8"
+  },
+  {
+    "nombre": "Orange",
+    "catalogo": "#29f"
+  },
+  {
+    "nombre": "Maroon",
+    "catalogo": "#058"
+  },
+  {
+    "nombre": "Maroon",
+    "catalogo": "#f1b"
+  },
+  {
+    "nombre": "Aquamarine",
+    "catalogo": "#9d6"
+  },
+  {
+    "nombre": "Khaki",
+    "catalogo": "#758"
+  },
+  {
+    "nombre": "Indigo",
+    "catalogo": "#aad"
+  },
+  {
+    "nombre": "Purple",
+    "catalogo": "#66e"
+  },
+  {
+    "nombre": "Mauv",
+    "catalogo": "#9f1"
+  },
+  {
+    "nombre": "Green",
+    "catalogo": "#de7"
+  },
+  {
+    "nombre": "Red",
+    "catalogo": "#c3b"
+  },
+  {
+    "nombre": "Orange",
+    "catalogo": "#1e3"
+  },
+  {
+    "nombre": "Mauv",
+    "catalogo": "#8e9"
+  },
+  {
+    "nombre": "Khaki",
+    "catalogo": "#77a"
+  },
+  {
+    "nombre": "Mauv",
+    "catalogo": "#33d"
+  },
+  {
+    "nombre": "Turquoise",
+    "catalogo": "#984"
+  },
+  {
+    "nombre": "Indigo",
+    "catalogo": "#33e"
+  },
+  {
+    "nombre": "Khaki",
+    "catalogo": "#cdb"
+  },
+  {
+    "nombre": "Yellow",
+    "catalogo": "#d49"
+  },
+  {
+    "nombre": "Indigo",
+    "catalogo": "#bdb"
+  },
+  {
+    "nombre": "Pink",
+    "catalogo": "#025"
+  },
+  {
+    "nombre": "Fuscia",
+    "catalogo": "#f5e"
+  },
+  {
+    "nombre": "Aquamarine",
+    "catalogo": "#dcd"
+  },
+  {
+    "nombre": "Goldenrod",
+    "catalogo": "#3b9"
+  },
+  {
+    "nombre": "Turquoise",
+    "catalogo": "#957"
+  },
+  {
+    "nombre": "Goldenrod",
+    "catalogo": "#55e"
+  },
+  {
+    "nombre": "Indigo",
+    "catalogo": "#f34"
+  },
+  {
+    "nombre": "Maroon",
+    "catalogo": "#7dd"
+  },
+  {
+    "nombre": "Violet",
+    "catalogo": "#706"
+  },
+  {
+    "nombre": "Violet",
+    "catalogo": "#2eb"
+  },
+  {
+    "nombre": "Green",
+    "catalogo": "#6f8"
+  },
+  {
+    "nombre": "Fuscia",
+    "catalogo": "#fbe"
+  },
+  {
+    "nombre": "Turquoise",
+    "catalogo": "#098"
+  },
+  {
+    "nombre": "Green",
+    "catalogo": "#fd6"
+  },
+  {
+    "nombre": "Teal",
+    "catalogo": "#6a2"
+  },
+  {
+    "nombre": "Purple",
+    "catalogo": "#37c"
+  },
+  {
+    "nombre": "Crimson",
+    "catalogo": "#cc0"
+  },
+  {
+    "nombre": "Purple",
+    "catalogo": "#798"
+  },
+  {
+    "nombre": "Indigo",
+    "catalogo": "#92b"
+  },
+  {
+    "nombre": "Fuscia",
+    "catalogo": "#d58"
+  },
+  {
+    "nombre": "Turquoise",
+    "catalogo": "#e41"
+  },
+  {
+    "nombre": "Green",
+    "catalogo": "#d5c"
+  },
+  {
+    "nombre": "Crimson",
+    "catalogo": "#fe0"
+  },
+  {
+    "nombre": "Indigo",
+    "catalogo": "#e86"
+  },
+  {
+    "nombre": "Pink",
+    "catalogo": "#adf"
+  },
+  {
+    "nombre": "Crimson",
+    "catalogo": "#d76"
+  },
+  {
+    "nombre": "Mauv",
+    "catalogo": "#9c8"
+  },
+  {
+    "nombre": "Yellow",
+    "catalogo": "#5e9"
+  },
+  {
+    "nombre": "Khaki",
+    "catalogo": "#430"
+  },
+  {
+    "nombre": "Turquoise",
+    "catalogo": "#f81"
+  },
+  {
+    "nombre": "Turquoise",
+    "catalogo": "#465"
+  },
+  {
+    "nombre": "Green",
+    "catalogo": "#8b0"
+  },
+  {
+    "nombre": "Mauv",
+    "catalogo": "#b78"
+  },
+  {
+    "nombre": "Mauv",
+    "catalogo": "#689"
+  },
+  {
+    "nombre": "Fuscia",
+    "catalogo": "#764"
+  },
+  {
+    "nombre": "Purple",
+    "catalogo": "#cba"
+  },
+  {
+    "nombre": "Purple",
+    "catalogo": "#afd"
+  },
+  {
+    "nombre": "Turquoise",
+    "catalogo": "#fe6"
+  },
+  {
+    "nombre": "Indigo",
+    "catalogo": "#2cf"
+  },
+  {
+    "nombre": "Mauv",
+    "catalogo": "#c08"
+  },
+  {
+    "nombre": "Goldenrod",
+    "catalogo": "#309"
+  },
+  {
+    "nombre": "Violet",
+    "catalogo": "#660"
+  },
+  {
+    "nombre": "Green",
+    "catalogo": "#8d9"
+  },
+  {
+    "nombre": "Orange",
+    "catalogo": "#10b"
+  },
+  {
+    "nombre": "Fuscia",
+    "catalogo": "#0b9"
+  },
+  {
+    "nombre": "Aquamarine",
+    "catalogo": "#4ee"
+  },
+  {
+    "nombre": "Puce",
+    "catalogo": "#f2e"
+  },
+  {
+    "nombre": "Maroon",
+    "catalogo": "#1ba"
+  },
+  {
+    "nombre": "Indigo",
+    "catalogo": "#c32"
+  },
+  {
+    "nombre": "Indigo",
+    "catalogo": "#29e"
+  },
+  {
+    "nombre": "Puce",
+    "catalogo": "#484"
+  },
+  {
+    "nombre": "Blue",
+    "catalogo": "#71e"
+  },
+  {
+    "nombre": "Yellow",
+    "catalogo": "#198"
+  },
+  {
+    "nombre": "Green",
+    "catalogo": "#f38"
+  },
+  {
+    "nombre": "Aquamarine",
+    "catalogo": "#ca7"
+  },
+  {
+    "nombre": "Puce",
+    "catalogo": "#946"
+  },
+  {
+    "nombre": "Maroon",
+    "catalogo": "#bf0"
+  },
+  {
+    "nombre": "Teal",
+    "catalogo": "#217"
+  },
+  {
+    "nombre": "Red",
+    "catalogo": "#797"
+  },
+  {
+    "nombre": "Pink",
+    "catalogo": "#2c5"
+  },
+  {
+    "nombre": "Blue",
+    "catalogo": "#438"
+  },
+  {
+    "nombre": "Violet",
+    "catalogo": "#146"
+  },
+  {
+    "nombre": "Violet",
+    "catalogo": "#7a6"
+  },
+  {
+    "nombre": "Blue",
+    "catalogo": "#727"
+  },
+  {
+    "nombre": "Teal",
+    "catalogo": "#0b3"
+  },
+  {
+    "nombre": "Teal",
+    "catalogo": "#134"
+  },
+  {
+    "nombre": "Turquoise",
+    "catalogo": "#fcc"
+  },
+  {
+    "nombre": "Green",
+    "catalogo": "#d9b"
+  },
+  {
+    "nombre": "Aquamarine",
+    "catalogo": "#21a"
+  },
+  {
+    "nombre": "Green",
+    "catalogo": "#745"
+  },
+  {
+    "nombre": "Indigo",
+    "catalogo": "#b99"
+  },
+  {
+    "nombre": "Crimson",
+    "catalogo": "#ee9"
+  },
+  {
+    "nombre": "Indigo",
+    "catalogo": "#350"
+  },
+  {
+    "nombre": "Orange",
+    "catalogo": "#338"
+  },
+  {
+    "nombre": "Mauv",
+    "catalogo": "#5c4"
+  },
+  {
+    "nombre": "Crimson",
+    "catalogo": "#c8a"
+  },
+  {
+    "nombre": "Fuscia",
+    "catalogo": "#48b"
+  },
+  {
+    "nombre": "Khaki",
+    "catalogo": "#bd3"
+  },
+  {
+    "nombre": "Maroon",
+    "catalogo": "#582"
+  },
+  {
+    "nombre": "Khaki",
+    "catalogo": "#0d9"
+  },
+  {
+    "nombre": "Fuscia",
+    "catalogo": "#1c7"
+  },
+  {
+    "nombre": "Yellow",
+    "catalogo": "#768"
+  },
+  {
+    "nombre": "Violet",
+    "catalogo": "#f67"
+  },
+  {
+    "nombre": "Blue",
+    "catalogo": "#2b8"
+  },
+  {
+    "nombre": "Crimson",
+    "catalogo": "#343"
+  },
+  {
+    "nombre": "Red",
+    "catalogo": "#823"
+  },
+  {
+    "nombre": "Indigo",
+    "catalogo": "#b13"
+  },
+  {
+    "nombre": "Khaki",
+    "catalogo": "#b31"
+  },
+  {
+    "nombre": "Mauv",
+    "catalogo": "#91d"
+  },
+  {
+    "nombre": "Puce",
+    "catalogo": "#555"
+  },
+  {
+    "nombre": "Indigo",
+    "catalogo": "#4b5"
+  },
+  {
+    "nombre": "Purple",
+    "catalogo": "#0ff"
+  },
+  {
+    "nombre": "Yellow",
+    "catalogo": "#cbd"
+  },
+  {
+    "nombre": "Teal",
+    "catalogo": "#161"
+  },
+  {
+    "nombre": "Khaki",
+    "catalogo": "#a26"
+  },
+  {
+    "nombre": "Teal",
+    "catalogo": "#f25"
+  },
+  {
+    "nombre": "Orange",
+    "catalogo": "#131"
+  },
+  {
+    "nombre": "Fuscia",
+    "catalogo": "#e1e"
+  },
+  {
+    "nombre": "Orange",
+    "catalogo": "#546"
+  },
+  {
+    "nombre": "Goldenrod",
+    "catalogo": "#c69"
+  },
+  {
+    "nombre": "Mauv",
+    "catalogo": "#08c"
+  },
+  {
+    "nombre": "Indigo",
+    "catalogo": "#bf0"
+  },
+  {
+    "nombre": "Blue",
+    "catalogo": "#ccc"
+  },
+  {
+    "nombre": "Turquoise",
+    "catalogo": "#dd3"
+  },
+  {
+    "nombre": "Puce",
+    "catalogo": "#921"
+  },
+  {
+    "nombre": "Violet",
+    "catalogo": "#874"
+  },
+  {
+    "nombre": "Khaki",
+    "catalogo": "#99d"
+  },
+  {
+    "nombre": "Red",
+    "catalogo": "#1cb"
+  },
+  {
+    "nombre": "Yellow",
+    "catalogo": "#105"
+  },
+  {
+    "nombre": "Goldenrod",
+    "catalogo": "#956"
+  },
+  {
+    "nombre": "Aquamarine",
+    "catalogo": "#26f"
+  },
+  {
+    "nombre": "Goldenrod",
+    "catalogo": "#08e"
+  },
+  {
+    "nombre": "Mauv",
+    "catalogo": "#a8d"
+  },
+  {
+    "nombre": "Puce",
+    "catalogo": "#ed7"
+  },
+  {
+    "nombre": "Puce",
+    "catalogo": "#f3e"
+  },
+  {
+    "nombre": "Teal",
+    "catalogo": "#30c"
+  },
+  {
+    "nombre": "Puce",
+    "catalogo": "#52e"
+  },
+  {
+    "nombre": "Turquoise",
+    "catalogo": "#496"
+  },
+  {
+    "nombre": "Teal",
+    "catalogo": "#e69"
+  },
+  {
+    "nombre": "Aquamarine",
+    "catalogo": "#979"
+  },
+  {
+    "nombre": "Red",
+    "catalogo": "#38e"
+  },
+  {
+    "nombre": "Blue",
+    "catalogo": "#0c2"
+  },
+  {
+    "nombre": "Red",
+    "catalogo": "#9d9"
+  },
+  {
+    "nombre": "Green",
+    "catalogo": "#82c"
+  },
+  {
+    "nombre": "Purple",
+    "catalogo": "#e0c"
+  },
+  {
+    "nombre": "Pink",
+    "catalogo": "#245"
+  },
+  {
+    "nombre": "Puce",
+    "catalogo": "#406"
+  },
+  {
+    "nombre": "Violet",
+    "catalogo": "#e63"
+  },
+  {
+    "nombre": "Red",
+    "catalogo": "#afa"
+  },
+  {
+    "nombre": "Orange",
+    "catalogo": "#a42"
+  },
+  {
+    "nombre": "Turquoise",
+    "catalogo": "#e2c"
+  },
+  {
+    "nombre": "Maroon",
+    "catalogo": "#8ab"
+  },
+  {
+    "nombre": "Khaki",
+    "catalogo": "#506"
+  },
+  {
+    "nombre": "Blue",
+    "catalogo": "#a1f"
+  },
+  {
+    "nombre": "Crimson",
+    "catalogo": "#17e"
+  },
+  {
+    "nombre": "Aquamarine",
+    "catalogo": "#038"
+  },
+  {
+    "nombre": "Teal",
+    "catalogo": "#0aa"
+  },
+  {
+    "nombre": "Maroon",
+    "catalogo": "#eb9"
+  },
+  {
+    "nombre": "Red",
+    "catalogo": "#73e"
+  },
+  {
+    "nombre": "Purple",
+    "catalogo": "#5e9"
+  },
+  {
+    "nombre": "Purple",
+    "catalogo": "#830"
+  },
+  {
+    "nombre": "Pink",
+    "catalogo": "#bb1"
+  },
+  {
+    "nombre": "Yellow",
+    "catalogo": "#d26"
+  },
+  {
+    "nombre": "Indigo",
+    "catalogo": "#e30"
+  },
+  {
+    "nombre": "Blue",
+    "catalogo": "#408"
+  },
+  {
+    "nombre": "Khaki",
+    "catalogo": "#51e"
+  },
+  {
+    "nombre": "Teal",
+    "catalogo": "#379"
+  },
+  {
+    "nombre": "Crimson",
+    "catalogo": "#fff"
+  },
+  {
+    "nombre": "Puce",
+    "catalogo": "#214"
+  },
+  {
+    "nombre": "Pink",
+    "catalogo": "#58d"
+  },
+  {
+    "nombre": "Yellow",
+    "catalogo": "#355"
+  },
+  {
+    "nombre": "Turquoise",
+    "catalogo": "#1ab"
+  },
+  {
+    "nombre": "Aquamarine",
+    "catalogo": "#21d"
+  },
+  {
+    "nombre": "Turquoise",
+    "catalogo": "#2db"
+  },
+  {
+    "nombre": "Blue",
+    "catalogo": "#9f4"
+  },
+  {
+    "nombre": "Crimson",
+    "catalogo": "#9fe"
+  },
+  {
+    "nombre": "Indigo",
+    "catalogo": "#5d3"
+  },
+  {
+    "nombre": "Purple",
+    "catalogo": "#589"
+  },
+  {
+    "nombre": "Pink",
+    "catalogo": "#1d2"
+  },
+  {
+    "nombre": "Blue",
+    "catalogo": "#4da"
+  },
+  {
+    "nombre": "Indigo",
+    "catalogo": "#162"
+  },
+  {
+    "nombre": "Mauv",
+    "catalogo": "#94c"
+  },
+  {
+    "nombre": "Violet",
+    "catalogo": "#309"
+  },
+  {
+    "nombre": "Green",
+    "catalogo": "#de4"
+  },
+  {
+    "nombre": "Green",
+    "catalogo": "#108"
+  },
+  {
+    "nombre": "Green",
+    "catalogo": "#016"
+  },
+  {
+    "nombre": "Indigo",
+    "catalogo": "#b81"
+  },
+  {
+    "nombre": "Khaki",
+    "catalogo": "#aea"
+  },
+  {
+    "nombre": "Violet",
+    "catalogo": "#eda"
+  },
+  {
+    "nombre": "Blue",
+    "catalogo": "#e7f"
+  },
+  {
+    "nombre": "Yellow",
+    "catalogo": "#27c"
+  },
+  {
+    "nombre": "Crimson",
+    "catalogo": "#26b"
+  },
+  {
+    "nombre": "Goldenrod",
+    "catalogo": "#889"
+  },
+  {
+    "nombre": "Red",
+    "catalogo": "#708"
+  },
+  {
+    "nombre": "Green",
+    "catalogo": "#145"
+  },
+  {
+    "nombre": "Goldenrod",
+    "catalogo": "#70d"
+  },
+  {
+    "nombre": "Puce",
+    "catalogo": "#8c1"
+  },
+  {
+    "nombre": "Goldenrod",
+    "catalogo": "#1cb"
+  },
+  {
+    "nombre": "Green",
+    "catalogo": "#a35"
+  },
+  {
+    "nombre": "Turquoise",
+    "catalogo": "#7c8"
+  },
+  {
+    "nombre": "Blue",
+    "catalogo": "#51a"
+  },
+  {
+    "nombre": "Teal",
+    "catalogo": "#a6b"
+  },
+  {
+    "nombre": "Aquamarine",
+    "catalogo": "#926"
+  },
+  {
+    "nombre": "Violet",
+    "catalogo": "#eca"
+  },
+  {
+    "nombre": "Indigo",
+    "catalogo": "#609"
+  },
+  {
+    "nombre": "Fuscia",
+    "catalogo": "#cf1"
+  },
+  {
+    "nombre": "Purple",
+    "catalogo": "#2cb"
+  },
+  {
+    "nombre": "Mauv",
+    "catalogo": "#add"
+  },
+  {
+    "nombre": "Blue",
+    "catalogo": "#df7"
+  },
+  {
+    "nombre": "Indigo",
+    "catalogo": "#2a9"
+  },
+  {
+    "nombre": "Yellow",
+    "catalogo": "#1f2"
+  },
+  {
+    "nombre": "Violet",
+    "catalogo": "#c2c"
+  },
+  {
+    "nombre": "Mauv",
+    "catalogo": "#16c"
+  },
+  {
+    "nombre": "Teal",
+    "catalogo": "#1db"
+  },
+  {
+    "nombre": "Fuscia",
+    "catalogo": "#a97"
+  },
+  {
+    "nombre": "Green",
+    "catalogo": "#085"
+  },
+  {
+    "nombre": "Turquoise",
+    "catalogo": "#5b7"
+  },
+  {
+    "nombre": "Goldenrod",
+    "catalogo": "#960"
+  },
+  {
+    "nombre": "Maroon",
+    "catalogo": "#104"
+  },
+  {
+    "nombre": "Maroon",
+    "catalogo": "#9f9"
+  },
+  {
+    "nombre": "Violet",
+    "catalogo": "#1f3"
+  },
+  {
+    "nombre": "Green",
+    "catalogo": "#ffe"
+  },
+  {
+    "nombre": "Aquamarine",
+    "catalogo": "#f30"
+  },
+  {
+    "nombre": "Teal",
+    "catalogo": "#126"
+  },
+  {
+    "nombre": "Turquoise",
+    "catalogo": "#688"
+  },
+  {
+    "nombre": "Pink",
+    "catalogo": "#524"
+  },
+  {
+    "nombre": "Khaki",
+    "catalogo": "#4e9"
+  },
+  {
+    "nombre": "Maroon",
+    "catalogo": "#60e"
+  },
+  {
+    "nombre": "Violet",
+    "catalogo": "#320"
+  },
+  {
+    "nombre": "Yellow",
+    "catalogo": "#d8f"
+  },
+  {
+    "nombre": "Teal",
+    "catalogo": "#368"
+  },
+  {
+    "nombre": "Goldenrod",
+    "catalogo": "#e04"
+  },
+  {
+    "nombre": "Yellow",
+    "catalogo": "#dbf"
+  },
+  {
+    "nombre": "Mauv",
+    "catalogo": "#095"
+  },
+  {
+    "nombre": "Orange",
+    "catalogo": "#035"
+  },
+  {
+    "nombre": "Blue",
+    "catalogo": "#4d3"
+  },
+  {
+    "nombre": "Fuscia",
+    "catalogo": "#ec3"
+  },
+  {
+    "nombre": "Blue",
+    "catalogo": "#724"
+  },
+  {
+    "nombre": "Fuscia",
+    "catalogo": "#e4a"
+  },
+  {
+    "nombre": "Violet",
+    "catalogo": "#9e6"
+  },
+  {
+    "nombre": "Green",
+    "catalogo": "#7b7"
+  },
+  {
+    "nombre": "Goldenrod",
+    "catalogo": "#f7e"
+  },
+  {
+    "nombre": "Fuscia",
+    "catalogo": "#05d"
+  },
+  {
+    "nombre": "Aquamarine",
+    "catalogo": "#85a"
+  },
+  {
+    "nombre": "Crimson",
+    "catalogo": "#dac"
+  },
+  {
+    "nombre": "Fuscia",
+    "catalogo": "#d2b"
+  },
+  {
+    "nombre": "Khaki",
+    "catalogo": "#df1"
+  },
+  {
+    "nombre": "Teal",
+    "catalogo": "#cac"
+  },
+  {
+    "nombre": "Maroon",
+    "catalogo": "#e7e"
+  },
+  {
+    "nombre": "Goldenrod",
+    "catalogo": "#04f"
+  },
+  {
+    "nombre": "Green",
+    "catalogo": "#6bb"
+  },
+  {
+    "nombre": "Aquamarine",
+    "catalogo": "#0c8"
+  },
+  {
+    "nombre": "Puce",
+    "catalogo": "#f3a"
+  },
+  {
+    "nombre": "Blue",
+    "catalogo": "#08a"
+  },
+  {
+    "nombre": "Khaki",
+    "catalogo": "#ffb"
+  },
+  {
+    "nombre": "Puce",
+    "catalogo": "#0b1"
+  },
+  {
+    "nombre": "Violet",
+    "catalogo": "#429"
+  },
+  {
+    "nombre": "Teal",
+    "catalogo": "#743"
+  },
+  {
+    "nombre": "Fuscia",
+    "catalogo": "#c82"
+  },
+  {
+    "nombre": "Yellow",
+    "catalogo": "#0e8"
+  },
+  {
+    "nombre": "Mauv",
+    "catalogo": "#b78"
+  },
+  {
+    "nombre": "Fuscia",
+    "catalogo": "#17c"
+  },
+  {
+    "nombre": "Blue",
+    "catalogo": "#0c0"
+  },
+  {
+    "nombre": "Orange",
+    "catalogo": "#029"
+  },
+  {
+    "nombre": "Aquamarine",
+    "catalogo": "#f02"
+  },
+  {
+    "nombre": "Turquoise",
+    "catalogo": "#10d"
+  },
+  {
+    "nombre": "Turquoise",
+    "catalogo": "#e30"
+  },
+  {
+    "nombre": "Red",
+    "catalogo": "#8d0"
+  },
+  {
+    "nombre": "Mauv",
+    "catalogo": "#db2"
+  },
+  {
+    "nombre": "Teal",
+    "catalogo": "#04c"
+  },
+  {
+    "nombre": "Green",
+    "catalogo": "#460"
+  },
+  {
+    "nombre": "Aquamarine",
+    "catalogo": "#25b"
+  },
+  {
+    "nombre": "Maroon",
+    "catalogo": "#063"
+  },
+  {
+    "nombre": "Blue",
+    "catalogo": "#c3c"
+  },
+  {
+    "nombre": "Purple",
+    "catalogo": "#ecb"
+  },
+  {
+    "nombre": "Pink",
+    "catalogo": "#965"
+  },
+  {
+    "nombre": "Indigo",
+    "catalogo": "#ae3"
+  },
+  {
+    "nombre": "Fuscia",
+    "catalogo": "#4d5"
+  },
+  {
+    "nombre": "Red",
+    "catalogo": "#724"
+  },
+  {
+    "nombre": "Indigo",
+    "catalogo": "#4bd"
+  },
+  {
+    "nombre": "Aquamarine",
+    "catalogo": "#c9b"
+  },
+  {
+    "nombre": "Yellow",
+    "catalogo": "#cd2"
+  },
+  {
+    "nombre": "Aquamarine",
+    "catalogo": "#e3b"
+  },
+  {
+    "nombre": "Red",
+    "catalogo": "#071"
+  },
+  {
+    "nombre": "Maroon",
+    "catalogo": "#899"
+  },
+  {
+    "nombre": "Yellow",
+    "catalogo": "#40b"
+  },
+  {
+    "nombre": "Turquoise",
+    "catalogo": "#1cf"
+  },
+  {
+    "nombre": "Maroon",
+    "catalogo": "#70b"
+  },
+  {
+    "nombre": "Khaki",
+    "catalogo": "#2e7"
+  },
+  {
+    "nombre": "Khaki",
+    "catalogo": "#688"
+  },
+  {
+    "nombre": "Turquoise",
+    "catalogo": "#316"
+  },
+  {
+    "nombre": "Red",
+    "catalogo": "#985"
+  },
+  {
+    "nombre": "Purple",
+    "catalogo": "#3ce"
+  },
+  {
+    "nombre": "Turquoise",
+    "catalogo": "#c38"
+  },
+  {
+    "nombre": "Blue",
+    "catalogo": "#1a9"
+  },
+  {
+    "nombre": "Mauv",
+    "catalogo": "#563"
+  },
+  {
+    "nombre": "Khaki",
+    "catalogo": "#700"
+  },
+  {
+    "nombre": "Red",
+    "catalogo": "#a18"
+  },
+  {
+    "nombre": "Orange",
+    "catalogo": "#6d0"
+  },
+  {
+    "nombre": "Mauv",
+    "catalogo": "#96a"
+  },
+  {
+    "nombre": "Indigo",
+    "catalogo": "#f11"
+  },
+  {
+    "nombre": "Crimson",
+    "catalogo": "#a4f"
+  },
+  {
+    "nombre": "Blue",
+    "catalogo": "#3c1"
+  },
+  {
+    "nombre": "Fuscia",
+    "catalogo": "#34b"
+  },
+  {
+    "nombre": "Crimson",
+    "catalogo": "#6be"
+  },
+  {
+    "nombre": "Fuscia",
+    "catalogo": "#e00"
+  },
+  {
+    "nombre": "Crimson",
+    "catalogo": "#3ae"
+  },
+  {
+    "nombre": "Violet",
+    "catalogo": "#733"
+  },
+  {
+    "nombre": "Aquamarine",
+    "catalogo": "#d74"
+  },
+  {
+    "nombre": "Orange",
+    "catalogo": "#638"
+  },
+  {
+    "nombre": "Violet",
+    "catalogo": "#423"
+  },
+  {
+    "nombre": "Khaki",
+    "catalogo": "#9ac"
+  },
+  {
+    "nombre": "Crimson",
+    "catalogo": "#86a"
+  },
+  {
+    "nombre": "Mauv",
+    "catalogo": "#e0f"
+  },
+  {
+    "nombre": "Teal",
+    "catalogo": "#1ac"
+  },
+  {
+    "nombre": "Puce",
+    "catalogo": "#04a"
+  },
+  {
+    "nombre": "Green",
+    "catalogo": "#76e"
+  },
+  {
+    "nombre": "Puce",
+    "catalogo": "#fcc"
+  },
+  {
+    "nombre": "Orange",
+    "catalogo": "#e43"
+  },
+  {
+    "nombre": "Purple",
+    "catalogo": "#8b9"
+  },
+  {
+    "nombre": "Blue",
+    "catalogo": "#f9a"
+  },
+  {
+    "nombre": "Turquoise",
+    "catalogo": "#b2d"
+  },
+  {
+    "nombre": "Orange",
+    "catalogo": "#5f6"
+  },
+  {
+    "nombre": "Puce",
+    "catalogo": "#296"
+  },
+  {
+    "nombre": "Purple",
+    "catalogo": "#652"
+  },
+  {
+    "nombre": "Blue",
+    "catalogo": "#c91"
+  },
+  {
+    "nombre": "Orange",
+    "catalogo": "#b0c"
+  },
+  {
+    "nombre": "Purple",
+    "catalogo": "#197"
+  },
+  {
+    "nombre": "Indigo",
+    "catalogo": "#9f0"
+  },
+  {
+    "nombre": "Purple",
+    "catalogo": "#e67"
+  },
+  {
+    "nombre": "Violet",
+    "catalogo": "#583"
+  },
+  {
+    "nombre": "Mauv",
+    "catalogo": "#d8b"
+  },
+  {
+    "nombre": "Yellow",
+    "catalogo": "#f53"
+  },
+  {
+    "nombre": "Fuscia",
+    "catalogo": "#7d1"
+  },
+  {
+    "nombre": "Khaki",
+    "catalogo": "#3d1"
+  },
+  {
+    "nombre": "Maroon",
+    "catalogo": "#5cc"
+  },
+  {
+    "nombre": "Violet",
+    "catalogo": "#11b"
+  },
+  {
+    "nombre": "Mauv",
+    "catalogo": "#ac7"
+  },
+  {
+    "nombre": "Yellow",
+    "catalogo": "#430"
+  },
+  {
+    "nombre": "Fuscia",
+    "catalogo": "#e4d"
+  },
+  {
+    "nombre": "Red",
+    "catalogo": "#0ad"
+  },
+  {
+    "nombre": "Blue",
+    "catalogo": "#224"
+  },
+  {
+    "nombre": "Purple",
+    "catalogo": "#d41"
+  },
+  {
+    "nombre": "Khaki",
+    "catalogo": "#a26"
+  },
+  {
+    "nombre": "Pink",
+    "catalogo": "#d9a"
+  },
+  {
+    "nombre": "Teal",
+    "catalogo": "#b96"
+  },
+  {
+    "nombre": "Teal",
+    "catalogo": "#984"
+  },
+  {
+    "nombre": "Green",
+    "catalogo": "#fc3"
+  },
+  {
+    "nombre": "Puce",
+    "catalogo": "#b35"
+  },
+  {
+    "nombre": "Green",
+    "catalogo": "#e49"
+  },
+  {
+    "nombre": "Fuscia",
+    "catalogo": "#1f4"
+  },
+  {
+    "nombre": "Turquoise",
+    "catalogo": "#dac"
+  },
+  {
+    "nombre": "Khaki",
+    "catalogo": "#169"
+  },
+  {
+    "nombre": "Aquamarine",
+    "catalogo": "#e4f"
+  },
+  {
+    "nombre": "Blue",
+    "catalogo": "#2ca"
+  },
+  {
+    "nombre": "Puce",
+    "catalogo": "#e24"
+  },
+  {
+    "nombre": "Indigo",
+    "catalogo": "#d05"
+  },
+  {
+    "nombre": "Blue",
+    "catalogo": "#b99"
+  },
+  {
+    "nombre": "Teal",
+    "catalogo": "#91a"
+  },
+  {
+    "nombre": "Crimson",
+    "catalogo": "#41c"
+  },
+  {
+    "nombre": "Goldenrod",
+    "catalogo": "#b3a"
+  },
+  {
+    "nombre": "Pink",
+    "catalogo": "#db9"
+  },
+  {
+    "nombre": "Goldenrod",
+    "catalogo": "#6ea"
+  },
+  {
+    "nombre": "Mauv",
+    "catalogo": "#40c"
+  },
+  {
+    "nombre": "Teal",
+    "catalogo": "#8cc"
+  },
+  {
+    "nombre": "Aquamarine",
+    "catalogo": "#76b"
+  },
+  {
+    "nombre": "Fuscia",
+    "catalogo": "#ec3"
+  },
+  {
+    "nombre": "Goldenrod",
+    "catalogo": "#e6a"
+  },
+  {
+    "nombre": "Violet",
+    "catalogo": "#4ac"
+  },
+  {
+    "nombre": "Mauv",
+    "catalogo": "#715"
+  },
+  {
+    "nombre": "Yellow",
+    "catalogo": "#409"
+  },
+  {
+    "nombre": "Khaki",
+    "catalogo": "#4f0"
+  },
+  {
+    "nombre": "Orange",
+    "catalogo": "#6d0"
+  },
+  {
+    "nombre": "Orange",
+    "catalogo": "#0be"
+  },
+  {
+    "nombre": "Khaki",
+    "catalogo": "#316"
+  },
+  {
+    "nombre": "Indigo",
+    "catalogo": "#cff"
+  },
+  {
+    "nombre": "Green",
+    "catalogo": "#759"
+  },
+  {
+    "nombre": "Turquoise",
+    "catalogo": "#949"
+  },
+  {
+    "nombre": "Maroon",
+    "catalogo": "#4db"
+  },
+  {
+    "nombre": "Fuscia",
+    "catalogo": "#9d5"
+  },
+  {
+    "nombre": "Blue",
+    "catalogo": "#cbb"
+  },
+  {
+    "nombre": "Teal",
+    "catalogo": "#be4"
+  },
+  {
+    "nombre": "Aquamarine",
+    "catalogo": "#7e7"
+  },
+  {
+    "nombre": "Turquoise",
+    "catalogo": "#ef5"
+  },
+  {
+    "nombre": "Maroon",
+    "catalogo": "#6c7"
+  },
+  {
+    "nombre": "Orange",
+    "catalogo": "#21b"
+  },
+  {
+    "nombre": "Turquoise",
+    "catalogo": "#ca2"
+  },
+  {
+    "nombre": "Yellow",
+    "catalogo": "#d7b"
+  },
+  {
+    "nombre": "Crimson",
+    "catalogo": "#33d"
+  },
+  {
+    "nombre": "Yellow",
+    "catalogo": "#334"
+  },
+  {
+    "nombre": "Turquoise",
+    "catalogo": "#cfe"
+  }
+]
